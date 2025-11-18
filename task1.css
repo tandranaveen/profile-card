@@ -1,0 +1,74 @@
+/* small, human-friendly CSS — nothing fancy */
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: "Trebuchet MS", Arial, sans-serif; }
+
+body {
+  background: linear-gradient(135deg, #7893db 0%, #c3d4f7 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 380px; /* keep it compact */
+}
+
+/* card */
+.profile-card {
+  background: #98afce;
+  padding: 18px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.16);
+}
+
+/* image */
+.profile-pic {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 10px;
+  display: block;
+  transition: transform .18s;
+}
+
+.profile-pic:hover { transform: translateY(-4px); }
+
+/* text */
+.name { font-size: 20px; color: #6b3e3e; margin-bottom: 6px; }
+.role { font-size: 14px; color: #604f4f; margin-bottom: 12px; }
+
+/* icons */
+.social-icons { display: flex; gap: 12px; justify-content: center; margin-bottom: 12px; }
+.social-icons a { color: #444; text-decoration: none; font-size: 22px; transition: color .12s; }
+
+/* subtle colors for each icon on hover */
+.icon-twitter:hover { color: #07b6fb; }
+.icon-instagram:hover { color: #e94242; }
+.icon-facebook:hover { color: #0b49ff; }
+
+ion-icon { font-size: 24px; vertical-align: middle; }
+
+/* follow button */
+.follow-button {
+  background: #fff;
+  color: #333;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: transform .12s, background .12s;
+}
+
+.follow-button:hover { transform: translateY(-2px); }
+.follow-button:focus { outline: 2px solid rgba(0,0,0,0.08); outline-offset: 3px; }
